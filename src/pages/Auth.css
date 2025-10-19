@@ -1,0 +1,301 @@
+/* -------------------------------
+   GLOBAL PAGE LAYOUT
+---------------------------------- */
+.auth-page {
+  min-height: 100vh;
+  background-color: #f7f6ff; /* Hostinger-like soft lavender */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* -------------------------------
+   HOSTINGER LOGO
+---------------------------------- */
+.hostinger-logo {
+  position: absolute;
+  top: 28px;
+  left: 36px;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.6px;
+  color: #2d2d2d;
+  user-select: none;
+}
+
+/* -------------------------------
+   CARD CONTAINER
+---------------------------------- */
+.auth-card {
+  width: 380px;
+  background-color: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.08);
+  padding: 40px 32px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* -------------------------------
+   TITLE
+---------------------------------- */
+.auth-title {
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+  color: #2b2b2b;
+  margin-bottom: 26px;
+}
+
+/* -------------------------------
+   GOOGLE LOGIN
+---------------------------------- */
+.oauth-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.oauth-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  border: 1px solid #e5e5ea;
+  border-radius: 8px;
+  background: #fff;
+  font-weight: 600;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.oauth-btn:hover {
+  border-color: #cfcfd8;
+  background-color: #fafafa;
+  transform: translateY(-1px);
+}
+
+.oauth-icon {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+/* -------------------------------
+   DIVIDER
+---------------------------------- */
+.or-divider {
+  text-align: center;
+  font-size: 12.5px;
+  color: #999;
+  margin: 18px 0 14px;
+  position: relative;
+}
+
+.or-divider::before,
+.or-divider::after {
+  content: "";
+  position: relative;
+  top: -2px;
+  display: inline-block;
+  width: 38%;
+  height: 1px;
+  background-color: #e5e5ea;
+  margin: 0 8px;
+}
+
+/* -------------------------------
+   FORM
+---------------------------------- */
+.auth-form {
+  margin-top: 4px;
+}
+
+.input-label {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #555;
+}
+
+.input {
+  width: 100%;
+  height: 42px;
+  border: 1px solid #e5e5ea;
+  border-radius: 8px;
+  padding: 0 12px;
+  margin: 8px 0 16px;
+  font-size: 14px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.input:focus {
+  border-color: #673de6;
+  box-shadow: 0 0 0 3px rgba(103, 61, 230, 0.1);
+  outline: none;
+}
+
+/* -------------------------------
+   PASSWORD FIELD
+---------------------------------- */
+.password-field {
+  position: relative;
+}
+
+.password-input {
+  padding-right: 38px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 17px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.toggle-password:hover {
+  color: #555;
+}
+
+/* -------------------------------
+   ERROR MESSAGE
+---------------------------------- */
+.error-msg {
+  background: #ffecec;
+  color: #b00020;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border: 1px solid #ffd0d0;
+}
+
+/* -------------------------------
+   PRIMARY BUTTON
+---------------------------------- */
+.primary-btn {
+  width: 100%;
+  height: 44px;
+  border: none;
+  border-radius: 8px;
+  background-color: #673de6;
+  color: #fff;
+  font-weight: 600;
+  font-size: 14.5px;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.primary-btn:hover {
+  background-color: #5a34c4;
+  transform: translateY(-1px);
+}
+
+/* -------------------------------
+   SWITCH MODE LINKS
+---------------------------------- */
+.switch-mode {
+  text-align: center;
+  margin-top: 18px;
+  color: #666;
+  font-size: 13px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #673de6;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  padding: 0;
+  transition: color 0.25s ease;
+}
+
+.link-btn:hover {
+  color: #512bc8;
+  text-decoration: underline;
+}
+
+/* -------------------------------
+   SUPPORT LINKS
+---------------------------------- */
+.support-links {
+  text-align: center;
+  margin-top: 14px;
+}
+
+.support-links a {
+  font-size: 13px;
+  color: #673de6;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.support-links a:hover {
+  color: #512bc8;
+  text-decoration: underline;
+}
+
+/* -------------------------------
+   LEGAL FOOTER
+---------------------------------- */
+.legal {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 11.5px;
+  color: #777;
+  line-height: 1.5;
+}
+
+.legal-link {
+  color: #673de6;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.25s ease;
+}
+
+.legal-link:hover {
+  color: #512bc8;
+  text-decoration: underline;
+}
+
+/* -------------------------------
+   RESPONSIVE DESIGN
+---------------------------------- */
+@media (max-width: 480px) {
+  .auth-card {
+    width: 90%;
+    padding: 32px 24px;
+  }
+
+  .hostinger-logo {
+    left: 20px;
+    top: 22px;
+    font-size: 14px;
+  }
+
+  .auth-title {
+    font-size: 22px;
+  }
+
+  .primary-btn,
+  .oauth-btn {
+    height: 42px;
+    font-size: 14px;
+  }
+}
